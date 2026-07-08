@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sewer Management System</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Sewer Management System</h1>
+    <p>Fast • Reliable • Professional Sewer Services</p>
+</header>
+
+<div class="container">
+
+    <div class="booking-card">
+
+        <h2>Book a Sewer Service</h2>
+
+        <form id="bookingForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Full Name"
+                required
+            >
+
+            <input
+                type="tel"
+                id="phone"
+                placeholder="Phone Number"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email (Optional)"
+            >
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Location / Address"
+                required
+            >
+
+            <button
+                type="button"
+                id="gpsBtn"
+                class="gpsBtn">
+                📍 Use My Current Location
+            </button>
+
+            <select id="service" required>
+                <option value="">Select Service</option>
+                <option>Residential</option>
+                <option>Commercial</option>
+                <option>Emergency</option>
+            </select>
+
+            <input
+                type="date"
+                id="date"
+                required
+            >
+
+            <input
+                type="time"
+                id="time"
+                required
+            >
+
+            <textarea
+                id="notes"
+                placeholder="Additional Notes"
+            ></textarea>
+
+            <button
+                type="submit"
+                id="submitBtn">
+                Book Service
+            </button>
+
+            <div class="loader" id="loader"></div>
+
+        </form>
+
+        <p id="message"></p>
+
+        <!-- Success Card -->
+
+        <div
+            id="successCard"
+            class="success-card"
+            style="display:none;">
+
+            <h2>🎉 Booking Submitted Successfully</h2>
+
+            <hr>
+
+            <p><strong>Booking ID:</strong> <span id="bookingId"></span></p>
+
+            <p><strong>Customer:</strong> <span id="customerName"></span></p>
+
+            <p><strong>Service:</strong> <span id="customerService"></span></p>
+
+            <p><strong>Date:</strong> <span id="customerDate"></span></p>
+
+            <p><strong>Time:</strong> <span id="customerTime"></span></p>
+
+            <p><strong>Status:</strong> Pending</p>
+
+            <p><strong>Payment:</strong> Unpaid</p>
+
+            <div class="success-buttons">
+
+                <button
+                    type="button"
+                    id="downloadReceiptBtn">
+                    📄 Download Receipt
+                </button>
+
+                <button
+                    type="button"
+                    id="newBookingBtn">
+                    ➕ Book Another Service
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<div style="text-align:center; margin:30px 0;">
+    <a href="login.html" class="admin-link">
+        🔐 Admin Login
+    </a>
+</div>
+<footer class="footer">
+
+    <h3>MG Blueprint</h3>
+
+    <p>Building Ideas Into Reality</p>
+
+    <p>Sewer Management System v1.0</p>
+
+    <p id="copyright"></p>
+
+</footer>
+
+<script>
+document.getElementById("copyright").innerHTML =
+"© " + new Date().getFullYear() +
+" MG Blueprint. All Rights Reserved.";
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script type="module" src="js/app.js"></script>
+
+</body>
+</html>

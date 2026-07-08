@@ -1,0 +1,644 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+}
+
+/* HEADER */
+
+.header{
+    background:#0077cc;
+    color:#fff;
+    text-align:center;
+    padding:30px 20px;
+}
+
+.header h1{
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.header p{
+    font-size:16px;
+}
+
+/* CONTAINER */
+
+.container{
+    display:flex;
+    justify-content:center;
+    padding:20px 15px;
+}
+
+.booking-card{
+    background:#fff;
+    width:100%;
+    max-width:500px;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.booking-card h2{
+    text-align:center;
+    color:#0077cc;
+    margin-bottom:20px;
+}
+
+/* FORM */
+
+form input,
+form select,
+form textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+form textarea{
+    height:100px;
+    resize:none;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#0077cc;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#005fa3;
+}
+
+/* SUCCESS */
+
+#message{
+    margin-top:15px;
+    text-align:center;
+    color:green;
+    font-weight:bold;
+}
+
+#successCard{
+    background:#e8f5e9;
+    border:2px solid #4CAF50;
+    border-radius:10px;
+    padding:20px;
+}
+
+#successCard h3{
+    color:#2e7d32;
+    margin-bottom:15px;
+}
+
+#successCard p{
+    margin:8px 0;
+}
+
+/* LOADER */
+
+.loader{
+    display:none;
+    margin:15px auto;
+    width:40px;
+    height:40px;
+    border:5px solid #ddd;
+    border-top:5px solid #0077cc;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    to{
+        transform:rotate(360deg);
+    }
+}
+
+/* DASHBOARD CARDS */
+
+.stats{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    margin-bottom:25px;
+}
+
+.stat-card{
+    flex:1;
+    min-width:170px;
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    text-align:center;
+}
+
+.stat-card h3{
+    color:#555;
+    margin-bottom:10px;
+}
+
+.stat-card h2{
+    color:#0077cc;
+    font-size:32px;
+}
+
+/* TABLE */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+table th,
+table td{
+    padding:14px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+    font-size:14px;
+}
+
+table th{
+    background:#0077cc;
+    color:#fff;
+}
+
+/* STATUS */
+
+.status{
+    padding:7px 14px;
+    border-radius:30px;
+    color:#fff;
+    font-size:13px;
+    font-weight:bold;
+    display:inline-block;
+    min-width:110px;
+    text-align:center;
+}
+
+.Pending{
+    background:#ff9800;
+}
+
+.Confirmed{
+    background:#1976d2;
+}
+
+.OntheWay{
+    background:#2e7d32;
+}
+
+/* VIEW BUTTON */
+
+.viewBtn{
+    background:#1976d2;
+    color:#fff;
+    border:none;
+    padding:10px 15px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.viewBtn:hover{
+    background:#125ca3;
+}
+
+/* MODAL */
+
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.65);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    padding:15px;
+}
+
+.modal-content{
+    background:#fff;
+    width:100%;
+    max-width:420px;
+    border-radius:18px;
+    padding:22px;
+    position:relative;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+    animation:popup .25s ease;
+    max-height:90vh;
+    overflow-y:auto;
+}
+
+.close{
+    position:absolute;
+    top:15px;
+    right:18px;
+    font-size:30px;
+    cursor:pointer;
+    color:#666;
+}
+
+.close:hover{
+    color:red;
+}
+
+.modal-content h2{
+    text-align:center;
+    color:#0077cc;
+    margin-bottom:20px;
+}
+
+.modal-content p{
+    margin:10px 0;
+    font-size:16px;
+    line-height:1.5;
+}
+
+.modal-content strong{
+    color:#0077cc;
+}
+
+.modal-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:20px;
+}
+
+.modal-buttons button{
+    width:100%;
+    padding:14px;
+    border-radius:10px;
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+}
+
+#callBtn{
+    background:#00BCD4;
+}
+
+#whatsappBtn{
+    background:#25D366;
+}
+
+#confirmBtn{
+    background:#1976D2;
+}
+
+#dispatchBtn{
+    background:#2E7D32;
+}
+
+#printBtn{
+    background:#6c757d;
+}
+.Completed{
+    background:#4CAF50;
+}
+
+.Cancelled{
+    background:#e53935;
+}
+
+#completeBtn{
+    background:#4CAF50;
+}
+
+#cancelBtn{
+    background:#e53935;
+}
+@keyframes popup{
+
+    from{
+        opacity:0;
+        transform:translateY(30px) scale(.95);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.header h1{
+    font-size:24px;
+}
+
+.stats{
+    flex-direction:column;
+}
+
+.stat-card{
+    width:100%;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+.modal-content{
+    width:95%;
+}
+
+}.actionBtn{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+width:100%;
+padding:14px;
+border-radius:10px;
+text-decoration:none;
+font-size:17px;
+font-weight:bold;
+color:white;
+margin-bottom:12px;
+transition:.3s;
+}
+
+#callBtn{
+background:#00ACC1;
+}
+
+#callBtn:hover{
+background:#0097A7;
+}
+
+#whatsappBtn{
+background:#25D366;
+}
+
+#whatsappBtn:hover{
+background:#1EBE5D;
+}
+/* ===========================
+   GPS BUTTON
+=========================== */
+
+.gpsBtn{
+    margin-bottom:15px;
+    background:#009688;
+    color:#fff;
+    font-weight:bold;
+}
+
+.gpsBtn:hover{
+    background:#00796B;
+}
+
+/* ===========================
+   SUCCESS CARD
+=========================== */
+
+.success-card{
+    margin-top:20px;
+    border-radius:12px;
+    background:#f1fff3;
+    border:2px solid #4CAF50;
+    padding:20px;
+    animation:popup .35s ease;
+}
+
+.success-card h2{
+    text-align:center;
+    color:#2E7D32;
+    margin-bottom:15px;
+}
+
+.success-card hr{
+    margin:15px 0;
+    border:none;
+    border-top:1px solid #ddd;
+}
+
+/* ===========================
+   SUCCESS BUTTONS
+=========================== */
+
+.success-buttons{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:20px;
+}
+
+#downloadReceiptBtn{
+    background:#673AB7;
+}
+
+#downloadReceiptBtn:hover{
+    background:#512DA8;
+}
+
+#newBookingBtn{
+    background:#0077CC;
+}
+
+#newBookingBtn:hover{
+    background:#005FA3;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.footer{
+    margin-top:40px;
+    background:#0b2239;
+    color:#fff;
+    text-align:center;
+    padding:30px 20px;
+}
+
+.footer h3{
+    margin-bottom:10px;
+    color:#4FC3F7;
+}
+
+.footer p{
+    margin:6px 0;
+    font-size:14px;
+}
+
+/* ===========================
+   SEARCH BOX
+=========================== */
+
+#searchInput{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    margin-bottom:20px;
+    font-size:15px;
+}
+
+#searchInput:focus{
+    outline:none;
+    border-color:#0077cc;
+    box-shadow:0 0 5px rgba(0,119,204,.3);
+}
+
+/* ===========================
+   DASHBOARD BUTTONS
+=========================== */
+
+#exportBtn{
+    background:#009688;
+}
+
+#exportBtn:hover{
+    background:#00796B;
+}
+
+#logoutBtn{
+    background:#E53935;
+}
+
+#logoutBtn:hover{
+    background:#C62828;
+}
+
+/* ===========================
+   MOBILE IMPROVEMENTS
+=========================== */
+
+@media(max-width:768px){
+
+    .booking-card{
+        padding:18px;
+    }
+
+    .header{
+        padding:25px 15px;
+    }
+
+    .header h1{
+        font-size:26px;
+    }
+
+    .modal-content{
+        width:100%;
+        max-width:100%;
+        border-radius:15px;
+    }
+
+    .modal-buttons{
+        gap:10px;
+    }
+
+    .actionBtn,
+    .modal-buttons button{
+        font-size:15px;
+        padding:13px;
+    }
+
+    .success-buttons{
+        gap:10px;
+    }
+
+}
+/* ===========================
+   LOGIN PAGE FOOTER
+=========================== */
+
+.login-card .footer{
+    background: transparent !important;
+    padding: 15px 0 0;
+    margin-top: 25px;
+    box-shadow: none;
+    border: none;
+}
+
+.login-card .footer h3{
+    display:none;
+}
+
+.login-card .footer p{
+    color:#777;
+    font-size:15px;
+    margin:0;
+}
+
+.login-card .footer strong{
+    color:#333;
+}
+/* ===========================
+   CHART
+=========================== */
+
+.chart-card{
+    background:#fff;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+    margin-bottom:25px;
+}
+
+.chart-card canvas{
+    width:100% !important;
+    height:280px !important;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.chart-card canvas{
+    height:220px !important;
+}
+
+}
+/* ===========================
+   DELETE BUTTON
+=========================== */
+
+#deleteBtn{
+    background:#b71c1c;
+    color:#fff;
+}
+
+#deleteBtn:hover{
+    background:#8b0000;
+}
+.admin-link{
+    display:inline-block;
+    padding:12px 25px;
+    background:#333;
+    color:#fff;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.admin-link:hover{
+    background:#0077cc;
+}

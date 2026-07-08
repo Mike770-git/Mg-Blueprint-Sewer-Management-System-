@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sewer Management System - Admin Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<header class="header">
+
+<h1>Sewer Management System</h1>
+
+<p>Admin Dashboard</p>
+
+<button id="logoutBtn">
+🚪 Logout
+</button>
+
+</header>
+
+<div class="container">
+
+<div style="width:100%;max-width:1300px;">
+
+<div style="
+background:#fff;
+padding:18px;
+margin-bottom:20px;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+">
+
+<h2>Welcome Administrator 👋</h2>
+
+<p>
+Monitor bookings, manage customers and track sewer service requests in real time.
+</p>
+
+</div>
+
+<!-- Statistics -->
+
+<div class="stats">
+
+<div class="stat-card">
+<h3>Today's Bookings</h3>
+<h2 id="todayBookings">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Total Bookings</h3>
+<h2 id="totalBookings">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Pending</h3>
+<h2 id="pendingBookings">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Confirmed</h3>
+<h2 id="confirmedBookings">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>On The Way</h3>
+<h2 id="onTheWayBookings">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Completed</h3>
+<h2 id="completedBookings">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Cancelled</h3>
+<h2 id="cancelledBookings">0</h2>
+</div>
+
+<div class="stat-card">
+<h3>Total Revenue</h3>
+<h2 id="totalRevenue">MWK 0</h2>
+</div>
+
+</div>
+
+<!-- Chart -->
+
+<div class="chart-card">
+
+<h2>Booking Statistics</h2>
+
+<canvas id="bookingChart"></canvas>
+
+</div>
+
+<h2 style="margin:25px 0;">
+Customer Bookings
+</h2>
+
+<input
+type="text"
+id="searchInput"
+placeholder="🔍 Search Booking ID, Name, Phone or Service..."
+>
+
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin:20px 0;">
+
+<button id="exportBtn">
+📄 Export CSV
+</button>
+
+<button id="refreshBtn">
+🔄 Refresh
+</button>
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Booking ID</th>
+<th>Customer</th>
+<th>Phone</th>
+<th>Service</th>
+<th>Date</th>
+<th>Status</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="bookingTable">
+
+</tbody>
+
+</table>
+
+<!-- Booking Modal -->
+
+<div id="bookingModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close">&times;</span>
+
+<h2>Booking Details</h2>
+
+<p><strong>Booking ID:</strong> <span id="mBookingId"></span></p>
+
+<p><strong>Customer:</strong> <span id="mName"></span></p>
+
+<p><strong>Phone:</strong> <span id="mPhone"></span></p>
+
+<p><strong>Email:</strong> <span id="mEmail"></span></p>
+
+<p><strong>Location:</strong> <span id="mLocation"></span></p>
+
+<p><strong>Service:</strong> <span id="mService"></span></p>
+
+<p><strong>Date:</strong> <span id="mDate"></span></p>
+
+<p><strong>Time:</strong> <span id="mTime"></span></p>
+
+<p><strong>Status:</strong> <span id="mStatus"></span></p>
+
+<p><strong>Payment:</strong> <span id="mPayment"></span></p>
+
+<p><strong>Notes:</strong></p>
+
+<p id="mNotes"></p>
+
+<hr>
+
+<div class="modal-buttons">
+
+<a
+id="callBtn"
+class="actionBtn"
+href="#">
+📞 Call Customer
+</a>
+
+<a
+id="whatsappBtn"
+class="actionBtn"
+target="_blank"
+href="#">
+🟢 WhatsApp
+</a>
+
+<a
+id="gpsBtn"
+class="actionBtn"
+target="_blank"
+href="#">
+📍 Open GPS
+</a>
+
+<button id="printBtn">
+🖨 Print Booking
+</button>
+
+<button id="confirmBtn">
+✅ Confirm
+</button>
+
+<button id="dispatchBtn">
+🚚 On The Way
+</button>
+
+<button id="completeBtn">
+✔ Complete
+</button>
+
+<button id="cancelBtn">
+❌ Cancel
+</button>
+<button id="deleteBtn" class="deleteBtn">
+🗑 Delete Booking
+</button>
+</div>
+
+</div>
+
+</div>
+
+<footer class="footer">
+
+<h3>MG Blueprint</h3>
+
+<p>Building Ideas Into Reality</p>
+
+<p>Sewer Management System v1.0</p>
+
+<p id="copyright"></p>
+
+</footer>
+
+<script>
+
+document.getElementById("copyright").innerHTML =
+"© " + new Date().getFullYear() + " MG Blueprint. All Rights Reserved.";
+
+document.getElementById("refreshBtn").onclick = function(){
+
+location.reload();
+
+};
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script type="module" src="js/app.js"></script>
+</script>
+
+<script type="module" src="js/admin.js"></script>
+
+</body>
+
+</html>

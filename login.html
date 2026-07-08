@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Login</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+
+body{
+    background:#f4f7fb;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.login-card{
+    width:95%;
+    max-width:400px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+}
+
+.login-card img{
+    width:90px;
+    display:block;
+    margin:0 auto 15px;
+}
+
+.login-card h2{
+    text-align:center;
+    color:#0077cc;
+    margin-bottom:10px;
+}
+
+.login-card p{
+    text-align:center;
+    color:#666;
+    margin-bottom:25px;
+}
+
+.login-card input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.login-card button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#0077cc;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+.login-card button:hover{
+    background:#005fa3;
+}
+
+#error{
+    color:red;
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+.footer{
+    text-align:center;
+    margin-top:20px;
+    color:#777;
+    font-size:14px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-card">
+
+<!-- Replace with your logo -->
+<img src="images/logo.png" alt="MG Blueprint">
+
+<h2>Admin Login</h2>
+
+<p>Sewer Management System</p>
+
+<input
+type="email"
+id="email"
+placeholder="Admin Email">
+
+<input
+type="password"
+id="password"
+placeholder="Password">
+
+<button id="loginBtn">
+🔐 Login
+</button>
+
+<p id="error"></p>
+
+<div class="footer">
+
+Powered by <strong>MG Blueprint</strong>
+
+</div>
+
+</div>
+
+<script type="module" src="js/login.js"></script>
+
+</body>
+
+</html>
